@@ -221,7 +221,7 @@ For security reports, see [SECURITY.md](SECURITY.md).
 
 ## License
 
-Licensed under the [MIT License](LICENSE). Before cutting a tagged public release, fill in the `<YEAR>` and `<COPYRIGHT HOLDER>` placeholders in `LICENSE` and `<OWNER>` in `package.json`, and review content provenance notes in [THIRD_PARTY.md](THIRD_PARTY.md) and [CONTENT_POLICY.md](CONTENT_POLICY.md).
+Licensed under the [MIT License](LICENSE). See [THIRD_PARTY.md](THIRD_PARTY.md) and [CONTENT_POLICY.md](CONTENT_POLICY.md) for third-party notices and content policy details.
 
 ## Disclaimer
 

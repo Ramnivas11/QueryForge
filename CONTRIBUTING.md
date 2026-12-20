@@ -2,7 +2,7 @@
 
 Thanks for considering a contribution. Please open an issue first for broad changes so the scope and approach can be discussed.
 
-This repository includes an MIT `LICENSE` template with placeholders (`<COPYRIGHT HOLDER>`, `<YEAR>`) that must be completed before a public release. Maintainers also review content and asset provenance before distributing accepted contributions.
+This repository is licensed under the MIT License (see [LICENSE](LICENSE)). Maintainers review content and asset provenance before distributing accepted contributions.
 
 ## Development setup
 
