@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      VITE_SITE_URL: https://example.invalid
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run lint
+      - run: npm run validate:questions
+      - run: npm test
+      - run: npm run test:browser
+      - run: npm run build
+      - name: Verify generated public indexes are reproducible
+        run: git diff --exit-code -- public/robots.txt public/sitemap.xml
+      - name: Run local Lighthouse CI
+        uses: treosh/lighthouse-ci-action@v13
+        with:
+          configPath: ./.lighthouserc.json
+          uploadArtifacts: true

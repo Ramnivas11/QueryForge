@@ -1,0 +1,22 @@
+name: Question content issue
+description: Report a question, hint, explanation, or schema issue
+title: "content: "
+labels: ["content"]
+body:
+  - type: input
+    id: question
+    attributes:
+      label: Question ID or title
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What appears incorrect?
+      description: Please do not paste proprietary source material.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Reproduction or evidence
