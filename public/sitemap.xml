@@ -1,1937 +1,1937 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://example.invalid/problems</loc>
+    <loc>https://queryforge.ramnivas.in/problems</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://example.invalid/cheatsheet</loc>
+    <loc>https://queryforge.ramnivas.in/cheatsheet</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://example.invalid/roadmap</loc>
+    <loc>https://queryforge.ramnivas.in/roadmap</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.invalid/progress</loc>
+    <loc>https://queryforge.ramnivas.in/progress</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://example.invalid/playground</loc>
+    <loc>https://queryforge.ramnivas.in/playground</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.invalid/cheatsheet/dbms-basics</loc>
+    <loc>https://queryforge.ramnivas.in/cheatsheet/dbms-basics</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://example.invalid/cheatsheet/er-modelling</loc>
+    <loc>https://queryforge.ramnivas.in/cheatsheet/er-modelling</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://example.invalid/cheatsheet/relational-keys</loc>
+    <loc>https://queryforge.ramnivas.in/cheatsheet/relational-keys</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://example.invalid/cheatsheet/relational-algebra</loc>
+    <loc>https://queryforge.ramnivas.in/cheatsheet/relational-algebra</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://example.invalid/cheatsheet/sql-quick-reference</loc>
+    <loc>https://queryforge.ramnivas.in/cheatsheet/sql-quick-reference</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://example.invalid/cheatsheet/normalization</loc>
+    <loc>https://queryforge.ramnivas.in/cheatsheet/normalization</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://example.invalid/cheatsheet/transactions</loc>
+    <loc>https://queryforge.ramnivas.in/cheatsheet/transactions</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://example.invalid/cheatsheet/concurrency-control</loc>
+    <loc>https://queryforge.ramnivas.in/cheatsheet/concurrency-control</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://example.invalid/cheatsheet/recovery</loc>
+    <loc>https://queryforge.ramnivas.in/cheatsheet/recovery</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://example.invalid/cheatsheet/indexing-storage</loc>
+    <loc>https://queryforge.ramnivas.in/cheatsheet/indexing-storage</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://example.invalid/cheatsheet/query-optimization</loc>
+    <loc>https://queryforge.ramnivas.in/cheatsheet/query-optimization</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://example.invalid/cheatsheet/distributed-modern-db</loc>
+    <loc>https://queryforge.ramnivas.in/cheatsheet/distributed-modern-db</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://example.invalid/cheatsheet/design-scenarios</loc>
+    <loc>https://queryforge.ramnivas.in/cheatsheet/design-scenarios</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://example.invalid/cheatsheet/formula-sheet</loc>
+    <loc>https://queryforge.ramnivas.in/cheatsheet/formula-sheet</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/all-active-employees</loc>
+    <loc>https://queryforge.ramnivas.in/problems/all-active-employees</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/department-names-and-locations</loc>
+    <loc>https://queryforge.ramnivas.in/problems/department-names-and-locations</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/high-budget-departments</loc>
+    <loc>https://queryforge.ramnivas.in/problems/high-budget-departments</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/catalog-products-listing</loc>
+    <loc>https://queryforge.ramnivas.in/problems/catalog-products-listing</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/customer-geographic-directory</loc>
+    <loc>https://queryforge.ramnivas.in/problems/customer-geographic-directory</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/products-priced-under-500</loc>
+    <loc>https://queryforge.ramnivas.in/problems/products-priced-under-500</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/university-course-directory</loc>
+    <loc>https://queryforge.ramnivas.in/problems/university-course-directory</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/four-credit-courses</loc>
+    <loc>https://queryforge.ramnivas.in/problems/four-credit-courses</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/active-bank-checking-accounts</loc>
+    <loc>https://queryforge.ramnivas.in/problems/active-bank-checking-accounts</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/high-value-account-balances</loc>
+    <loc>https://queryforge.ramnivas.in/problems/high-value-account-balances</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/film-release-years</loc>
+    <loc>https://queryforge.ramnivas.in/problems/film-release-years</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/movies-released-after-2015</loc>
+    <loc>https://queryforge.ramnivas.in/problems/movies-released-after-2015</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/distinct-book-genres</loc>
+    <loc>https://queryforge.ramnivas.in/problems/distinct-book-genres</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/books-with-high-copy-count</loc>
+    <loc>https://queryforge.ramnivas.in/problems/books-with-high-copy-count</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/pro-subscription-accounts</loc>
+    <loc>https://queryforge.ramnivas.in/problems/pro-subscription-accounts</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/active-saas-subscriptions</loc>
+    <loc>https://queryforge.ramnivas.in/problems/active-saas-subscriptions</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/warehouse-capacity-overview</loc>
+    <loc>https://queryforge.ramnivas.in/problems/warehouse-capacity-overview</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/high-capacity-warehouses</loc>
+    <loc>https://queryforge.ramnivas.in/problems/high-capacity-warehouses</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/salary-range-filter</loc>
+    <loc>https://queryforge.ramnivas.in/problems/salary-range-filter</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/san-francisco-and-austin-departments</loc>
+    <loc>https://queryforge.ramnivas.in/problems/san-francisco-and-austin-departments</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/active-employees-in-engineering-or-sales</loc>
+    <loc>https://queryforge.ramnivas.in/problems/active-employees-in-engineering-or-sales</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/out-of-stock-or-high-price-products</loc>
+    <loc>https://queryforge.ramnivas.in/problems/out-of-stock-or-high-price-products</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/customers-in-north-america</loc>
+    <loc>https://queryforge.ramnivas.in/problems/customers-in-north-america</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/search-products-by-keyword</loc>
+    <loc>https://queryforge.ramnivas.in/problems/search-products-by-keyword</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/completed-orders-above-1000</loc>
+    <loc>https://queryforge.ramnivas.in/problems/completed-orders-above-1000</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/tenured-professors-with-high-salary</loc>
+    <loc>https://queryforge.ramnivas.in/problems/tenured-professors-with-high-salary</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/recent-undergraduates</loc>
+    <loc>https://queryforge.ramnivas.in/problems/recent-undergraduates</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/students-with-grade-a-or-b</loc>
+    <loc>https://queryforge.ramnivas.in/problems/students-with-grade-a-or-b</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/flagged-fraudulent-transactions</loc>
+    <loc>https://queryforge.ramnivas.in/problems/flagged-fraudulent-transactions</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/large-debit-transactions</loc>
+    <loc>https://queryforge.ramnivas.in/problems/large-debit-transactions</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/high-budget-sci-fi-movies</loc>
+    <loc>https://queryforge.ramnivas.in/problems/high-budget-sci-fi-movies</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/long-feature-films</loc>
+    <loc>https://queryforge.ramnivas.in/problems/long-feature-films</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/thick-books-filter</loc>
+    <loc>https://queryforge.ramnivas.in/problems/thick-books-filter</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/late-fee-incurred-loans</loc>
+    <loc>https://queryforge.ramnivas.in/problems/late-fee-incurred-loans</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/organic-acquisition-users</loc>
+    <loc>https://queryforge.ramnivas.in/problems/organic-acquisition-users</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/reorder-alert-inventory</loc>
+    <loc>https://queryforge.ramnivas.in/problems/reorder-alert-inventory</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/top-3-highest-paid-employees</loc>
+    <loc>https://queryforge.ramnivas.in/problems/top-3-highest-paid-employees</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/most-recent-hires</loc>
+    <loc>https://queryforge.ramnivas.in/problems/most-recent-hires</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/alphabetical-employee-directory</loc>
+    <loc>https://queryforge.ramnivas.in/problems/alphabetical-employee-directory</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/most-expensive-products</loc>
+    <loc>https://queryforge.ramnivas.in/problems/most-expensive-products</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/cheapest-active-products</loc>
+    <loc>https://queryforge.ramnivas.in/problems/cheapest-active-products</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/product-pagination-offset</loc>
+    <loc>https://queryforge.ramnivas.in/problems/product-pagination-offset</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/largest-customer-orders</loc>
+    <loc>https://queryforge.ramnivas.in/problems/largest-customer-orders</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/highest-scoring-enrollments</loc>
+    <loc>https://queryforge.ramnivas.in/problems/highest-scoring-enrollments</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/professors-ordered-by-salary</loc>
+    <loc>https://queryforge.ramnivas.in/problems/professors-ordered-by-salary</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/highest-account-balances</loc>
+    <loc>https://queryforge.ramnivas.in/problems/highest-account-balances</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/most-recent-transactions</loc>
+    <loc>https://queryforge.ramnivas.in/problems/most-recent-transactions</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/longest-movies</loc>
+    <loc>https://queryforge.ramnivas.in/problems/longest-movies</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/top-box-office-grossing-films</loc>
+    <loc>https://queryforge.ramnivas.in/problems/top-box-office-grossing-films</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/longest-books-by-page-count</loc>
+    <loc>https://queryforge.ramnivas.in/problems/longest-books-by-page-count</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/recent-user-signups</loc>
+    <loc>https://queryforge.ramnivas.in/problems/recent-user-signups</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/most-expensive-subscriptions</loc>
+    <loc>https://queryforge.ramnivas.in/problems/most-expensive-subscriptions</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/highest-cost-shipments</loc>
+    <loc>https://queryforge.ramnivas.in/problems/highest-cost-shipments</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/top-rated-suppliers</loc>
+    <loc>https://queryforge.ramnivas.in/problems/top-rated-suppliers</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/total-company-payroll</loc>
+    <loc>https://queryforge.ramnivas.in/problems/total-company-payroll</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/average-employee-salary</loc>
+    <loc>https://queryforge.ramnivas.in/problems/average-employee-salary</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/salary-range-spread</loc>
+    <loc>https://queryforge.ramnivas.in/problems/salary-range-spread</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/total-count-of-active-staff</loc>
+    <loc>https://queryforge.ramnivas.in/problems/total-count-of-active-staff</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/total-inventory-units-available</loc>
+    <loc>https://queryforge.ramnivas.in/problems/total-inventory-units-available</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/average-product-price</loc>
+    <loc>https://queryforge.ramnivas.in/problems/average-product-price</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/total-gross-revenue-from-orders</loc>
+    <loc>https://queryforge.ramnivas.in/problems/total-gross-revenue-from-orders</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/average-customer-review-rating</loc>
+    <loc>https://queryforge.ramnivas.in/problems/average-customer-review-rating</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/total-enrolled-student-instances</loc>
+    <loc>https://queryforge.ramnivas.in/problems/total-enrolled-student-instances</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/average-student-grade-score</loc>
+    <loc>https://queryforge.ramnivas.in/problems/average-student-grade-score</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/total-banking-deposits-balance</loc>
+    <loc>https://queryforge.ramnivas.in/problems/total-banking-deposits-balance</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/total-debit-transaction-volume</loc>
+    <loc>https://queryforge.ramnivas.in/problems/total-debit-transaction-volume</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/total-film-box-office-gross</loc>
+    <loc>https://queryforge.ramnivas.in/problems/total-film-box-office-gross</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/average-film-duration</loc>
+    <loc>https://queryforge.ramnivas.in/problems/average-film-duration</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/total-book-physical-copies</loc>
+    <loc>https://queryforge.ramnivas.in/problems/total-book-physical-copies</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/monthly-recurring-revenue-mrr</loc>
+    <loc>https://queryforge.ramnivas.in/problems/monthly-recurring-revenue-mrr</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/total-registered-saas-users</loc>
+    <loc>https://queryforge.ramnivas.in/problems/total-registered-saas-users</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/total-freight-shipping-spend</loc>
+    <loc>https://queryforge.ramnivas.in/problems/total-freight-shipping-spend</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/headcount-by-department</loc>
+    <loc>https://queryforge.ramnivas.in/problems/headcount-by-department</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/average-salary-by-department</loc>
+    <loc>https://queryforge.ramnivas.in/problems/average-salary-by-department</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/departments-with-more-than-3-employees</loc>
+    <loc>https://queryforge.ramnivas.in/problems/departments-with-more-than-3-employees</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/high-average-salary-departments</loc>
+    <loc>https://queryforge.ramnivas.in/problems/high-average-salary-departments</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/product-count-by-category</loc>
+    <loc>https://queryforge.ramnivas.in/problems/product-count-by-category</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/customer-order-frequency</loc>
+    <loc>https://queryforge.ramnivas.in/problems/customer-order-frequency</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/order-revenue-by-status</loc>
+    <loc>https://queryforge.ramnivas.in/problems/order-revenue-by-status</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/categories-with-at-least-3-products</loc>
+    <loc>https://queryforge.ramnivas.in/problems/categories-with-at-least-3-products</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/student-count-by-major</loc>
+    <loc>https://queryforge.ramnivas.in/problems/student-count-by-major</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/average-grade-by-course</loc>
+    <loc>https://queryforge.ramnivas.in/problems/average-grade-by-course</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/courses-with-low-average-grades</loc>
+    <loc>https://queryforge.ramnivas.in/problems/courses-with-low-average-grades</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/account-count-by-type</loc>
+    <loc>https://queryforge.ramnivas.in/problems/account-count-by-type</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/high-activity-accounts</loc>
+    <loc>https://queryforge.ramnivas.in/problems/high-activity-accounts</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/movie-count-by-genre</loc>
+    <loc>https://queryforge.ramnivas.in/problems/movie-count-by-genre</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/average-film-score-by-movie</loc>
+    <loc>https://queryforge.ramnivas.in/problems/average-film-score-by-movie</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/books-count-by-genre</loc>
+    <loc>https://queryforge.ramnivas.in/problems/books-count-by-genre</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/signups-by-utm-source</loc>
+    <loc>https://queryforge.ramnivas.in/problems/signups-by-utm-source</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/shipments-count-by-carrier</loc>
+    <loc>https://queryforge.ramnivas.in/problems/shipments-count-by-carrier</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/employees-with-department-names</loc>
+    <loc>https://queryforge.ramnivas.in/problems/employees-with-department-names</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/employees-and-their-assigned-projects</loc>
+    <loc>https://queryforge.ramnivas.in/problems/employees-and-their-assigned-projects</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/employee-and-manager-direct-reports</loc>
+    <loc>https://queryforge.ramnivas.in/problems/employee-and-manager-direct-reports</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/products-with-category-name</loc>
+    <loc>https://queryforge.ramnivas.in/problems/products-with-category-name</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/customer-orders-with-customer-details</loc>
+    <loc>https://queryforge.ramnivas.in/problems/customer-orders-with-customer-details</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/detailed-line-items-with-product-names</loc>
+    <loc>https://queryforge.ramnivas.in/problems/detailed-line-items-with-product-names</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/customer-reviews-with-product-information</loc>
+    <loc>https://queryforge.ramnivas.in/problems/customer-reviews-with-product-information</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/courses-with-professor-and-department</loc>
+    <loc>https://queryforge.ramnivas.in/problems/courses-with-professor-and-department</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/student-course-enrollments-with-grades</loc>
+    <loc>https://queryforge.ramnivas.in/problems/student-course-enrollments-with-grades</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/transactions-with-merchant-and-account-info</loc>
+    <loc>https://queryforge.ramnivas.in/problems/transactions-with-merchant-and-account-info</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/active-loans-with-account-details</loc>
+    <loc>https://queryforge.ramnivas.in/problems/active-loans-with-account-details</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/movies-with-genre-names</loc>
+    <loc>https://queryforge.ramnivas.in/problems/movies-with-genre-names</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/movie-cast-list-with-characters</loc>
+    <loc>https://queryforge.ramnivas.in/problems/movie-cast-list-with-characters</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/books-with-author-and-publisher</loc>
+    <loc>https://queryforge.ramnivas.in/problems/books-with-author-and-publisher</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/active-book-loans-with-member-info</loc>
+    <loc>https://queryforge.ramnivas.in/problems/active-book-loans-with-member-info</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/user-events-with-subscription-status</loc>
+    <loc>https://queryforge.ramnivas.in/problems/user-events-with-subscription-status</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/inventory-with-warehouse-and-supplier</loc>
+    <loc>https://queryforge.ramnivas.in/problems/inventory-with-warehouse-and-supplier</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/delivered-shipments-origin-warehouse</loc>
+    <loc>https://queryforge.ramnivas.in/problems/delivered-shipments-origin-warehouse</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/all-departments-and-employee-headcounts</loc>
+    <loc>https://queryforge.ramnivas.in/problems/all-departments-and-employee-headcounts</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/departments-with-no-employees</loc>
+    <loc>https://queryforge.ramnivas.in/problems/departments-with-no-employees</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/projects-with-no-assigned-employees</loc>
+    <loc>https://queryforge.ramnivas.in/problems/projects-with-no-assigned-employees</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/all-customers-and-their-total-spend</loc>
+    <loc>https://queryforge.ramnivas.in/problems/all-customers-and-their-total-spend</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/customers-who-never-placed-an-order</loc>
+    <loc>https://queryforge.ramnivas.in/problems/customers-who-never-placed-an-order</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/products-never-ordered</loc>
+    <loc>https://queryforge.ramnivas.in/problems/products-never-ordered</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/products-without-any-reviews</loc>
+    <loc>https://queryforge.ramnivas.in/problems/products-without-any-reviews</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/professors-without-assigned-courses</loc>
+    <loc>https://queryforge.ramnivas.in/problems/professors-without-assigned-courses</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/students-without-any-enrollments</loc>
+    <loc>https://queryforge.ramnivas.in/problems/students-without-any-enrollments</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/accounts-without-any-transactions</loc>
+    <loc>https://queryforge.ramnivas.in/problems/accounts-without-any-transactions</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/merchants-without-any-sales</loc>
+    <loc>https://queryforge.ramnivas.in/problems/merchants-without-any-sales</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/movies-without-any-user-ratings</loc>
+    <loc>https://queryforge.ramnivas.in/problems/movies-without-any-user-ratings</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/actors-not-cast-in-any-movies</loc>
+    <loc>https://queryforge.ramnivas.in/problems/actors-not-cast-in-any-movies</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/authors-with-no-books-in-catalog</loc>
+    <loc>https://queryforge.ramnivas.in/problems/authors-with-no-books-in-catalog</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/members-with-no-borrowing-history</loc>
+    <loc>https://queryforge.ramnivas.in/problems/members-with-no-borrowing-history</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/users-with-no-telemetry-events</loc>
+    <loc>https://queryforge.ramnivas.in/problems/users-with-no-telemetry-events</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/warehouses-with-no-outbound-shipments</loc>
+    <loc>https://queryforge.ramnivas.in/problems/warehouses-with-no-outbound-shipments</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/suppliers-with-no-stored-inventory</loc>
+    <loc>https://queryforge.ramnivas.in/problems/suppliers-with-no-stored-inventory</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/employees-earning-above-department-average</loc>
+    <loc>https://queryforge.ramnivas.in/problems/employees-earning-above-department-average</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/employees-in-top-funded-department</loc>
+    <loc>https://queryforge.ramnivas.in/problems/employees-in-top-funded-department</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/departments-with-at-least-one-project-assigned</loc>
+    <loc>https://queryforge.ramnivas.in/problems/departments-with-at-least-one-project-assigned</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/products-more-expensive-than-average</loc>
+    <loc>https://queryforge.ramnivas.in/problems/products-more-expensive-than-average</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/customers-who-bought-computers</loc>
+    <loc>https://queryforge.ramnivas.in/problems/customers-who-bought-computers</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/customers-with-multiple-reviews</loc>
+    <loc>https://queryforge.ramnivas.in/problems/customers-with-multiple-reviews</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/students-with-above-average-scores-in-cs101</loc>
+    <loc>https://queryforge.ramnivas.in/problems/students-with-above-average-scores-in-cs101</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/courses-with-grade-c-or-lower</loc>
+    <loc>https://queryforge.ramnivas.in/problems/courses-with-grade-c-or-lower</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/professors-earning-above-average-salary</loc>
+    <loc>https://queryforge.ramnivas.in/problems/professors-earning-above-average-salary</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/accounts-with-above-average-balances</loc>
+    <loc>https://queryforge.ramnivas.in/problems/accounts-with-above-average-balances</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/merchants-with-single-transaction-exceeding-1000</loc>
+    <loc>https://queryforge.ramnivas.in/problems/merchants-with-single-transaction-exceeding-1000</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/movies-with-rating-score-higher-than-inception</loc>
+    <loc>https://queryforge.ramnivas.in/problems/movies-with-rating-score-higher-than-inception</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/actors-cast-in-christopher-nolan-film</loc>
+    <loc>https://queryforge.ramnivas.in/problems/actors-cast-in-christopher-nolan-film</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/books-with-more-pages-than-clean-code</loc>
+    <loc>https://queryforge.ramnivas.in/problems/books-with-more-pages-than-clean-code</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/members-currently-borrowing-books</loc>
+    <loc>https://queryforge.ramnivas.in/problems/members-currently-borrowing-books</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/users-who-subscribed-to-enterprise-plan</loc>
+    <loc>https://queryforge.ramnivas.in/problems/users-who-subscribed-to-enterprise-plan</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/warehouses-storing-more-than-10000-units-of-any-item</loc>
+    <loc>https://queryforge.ramnivas.in/problems/warehouses-storing-more-than-10000-units-of-any-item</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/suppliers-of-below-reorder-inventory</loc>
+    <loc>https://queryforge.ramnivas.in/problems/suppliers-of-below-reorder-inventory</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/department-payroll-cte</loc>
+    <loc>https://queryforge.ramnivas.in/problems/department-payroll-cte</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/top-earner-per-department-cte</loc>
+    <loc>https://queryforge.ramnivas.in/problems/top-earner-per-department-cte</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/recursive-number-series-1-to-5</loc>
+    <loc>https://queryforge.ramnivas.in/problems/recursive-number-series-1-to-5</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/customer-order-metrics-cte</loc>
+    <loc>https://queryforge.ramnivas.in/problems/customer-order-metrics-cte</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/product-profit-margin-cte</loc>
+    <loc>https://queryforge.ramnivas.in/problems/product-profit-margin-cte</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/order-item-revenue-cte</loc>
+    <loc>https://queryforge.ramnivas.in/problems/order-item-revenue-cte</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/student-average-gpa-cte</loc>
+    <loc>https://queryforge.ramnivas.in/problems/student-average-gpa-cte</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/course-enrollment-counts-cte</loc>
+    <loc>https://queryforge.ramnivas.in/problems/course-enrollment-counts-cte</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/account-total-debits-cte</loc>
+    <loc>https://queryforge.ramnivas.in/problems/account-total-debits-cte</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/high-volume-merchants-cte</loc>
+    <loc>https://queryforge.ramnivas.in/problems/high-volume-merchants-cte</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/movie-profitability-multiplier-cte</loc>
+    <loc>https://queryforge.ramnivas.in/problems/movie-profitability-multiplier-cte</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/top-rated-film-cte</loc>
+    <loc>https://queryforge.ramnivas.in/problems/top-rated-film-cte</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/author-total-copies-cte</loc>
+    <loc>https://queryforge.ramnivas.in/problems/author-total-copies-cte</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/publisher-catalog-breadth-cte</loc>
+    <loc>https://queryforge.ramnivas.in/problems/publisher-catalog-breadth-cte</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/user-event-activity-cte</loc>
+    <loc>https://queryforge.ramnivas.in/problems/user-event-activity-cte</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/active-paid-subscribers-cte</loc>
+    <loc>https://queryforge.ramnivas.in/problems/active-paid-subscribers-cte</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/warehouse-inventory-summary-cte</loc>
+    <loc>https://queryforge.ramnivas.in/problems/warehouse-inventory-summary-cte</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/carrier-average-shipping-cost-cte</loc>
+    <loc>https://queryforge.ramnivas.in/problems/carrier-average-shipping-cost-cte</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/employee-salary-tier-classification</loc>
+    <loc>https://queryforge.ramnivas.in/problems/employee-salary-tier-classification</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/project-status-priority</loc>
+    <loc>https://queryforge.ramnivas.in/problems/project-status-priority</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/product-stock-availability-flag</loc>
+    <loc>https://queryforge.ramnivas.in/problems/product-stock-availability-flag</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/conditional-count-of-orders-by-status</loc>
+    <loc>https://queryforge.ramnivas.in/problems/conditional-count-of-orders-by-status</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/customer-order-value-bracket</loc>
+    <loc>https://queryforge.ramnivas.in/problems/customer-order-value-bracket</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/grade-pass-fail-status</loc>
+    <loc>https://queryforge.ramnivas.in/problems/grade-pass-fail-status</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/professor-tenure-label</loc>
+    <loc>https://queryforge.ramnivas.in/problems/professor-tenure-label</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/course-credit-load-label</loc>
+    <loc>https://queryforge.ramnivas.in/problems/course-credit-load-label</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/transaction-fraud-alert-tag</loc>
+    <loc>https://queryforge.ramnivas.in/problems/transaction-fraud-alert-tag</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/account-balance-health-check</loc>
+    <loc>https://queryforge.ramnivas.in/problems/account-balance-health-check</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/movie-era-categorization</loc>
+    <loc>https://queryforge.ramnivas.in/problems/movie-era-categorization</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/box-office-hit-classification</loc>
+    <loc>https://queryforge.ramnivas.in/problems/box-office-hit-classification</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/book-length-category</loc>
+    <loc>https://queryforge.ramnivas.in/problems/book-length-category</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/member-loan-return-status</loc>
+    <loc>https://queryforge.ramnivas.in/problems/member-loan-return-status</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/subscription-revenue-category</loc>
+    <loc>https://queryforge.ramnivas.in/problems/subscription-revenue-category</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/user-event-device-type</loc>
+    <loc>https://queryforge.ramnivas.in/problems/user-event-device-type</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/shipment-delivery-performance</loc>
+    <loc>https://queryforge.ramnivas.in/problems/shipment-delivery-performance</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/supplier-quality-tier</loc>
+    <loc>https://queryforge.ramnivas.in/problems/supplier-quality-tier</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/top-executives-without-managers</loc>
+    <loc>https://queryforge.ramnivas.in/problems/top-executives-without-managers</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/manager-name-with-coalesce-default</loc>
+    <loc>https://queryforge.ramnivas.in/problems/manager-name-with-coalesce-default</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/bonus-payment-coalesce-to-zero</loc>
+    <loc>https://queryforge.ramnivas.in/problems/bonus-payment-coalesce-to-zero</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/root-merchandise-categories</loc>
+    <loc>https://queryforge.ramnivas.in/problems/root-merchandise-categories</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/customer-review-comments-with-fallback</loc>
+    <loc>https://queryforge.ramnivas.in/problems/customer-review-comments-with-fallback</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/products-with-non-zero-stock</loc>
+    <loc>https://queryforge.ramnivas.in/problems/products-with-non-zero-stock</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/courses-without-assigned-professor</loc>
+    <loc>https://queryforge.ramnivas.in/problems/courses-without-assigned-professor</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/student-enrollment-scores-not-null</loc>
+    <loc>https://queryforge.ramnivas.in/problems/student-enrollment-scores-not-null</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/transactions-without-merchant-transfers</loc>
+    <loc>https://queryforge.ramnivas.in/problems/transactions-without-merchant-transfers</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/merchant-name-display-with-coalesce</loc>
+    <loc>https://queryforge.ramnivas.in/problems/merchant-name-display-with-coalesce</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/unreturned-book-loans-return-date-check</loc>
+    <loc>https://queryforge.ramnivas.in/problems/unreturned-book-loans-return-date-check</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/book-loan-return-status-label</loc>
+    <loc>https://queryforge.ramnivas.in/problems/book-loan-return-status-label</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/ongoing-active-subscriptions-end-date</loc>
+    <loc>https://queryforge.ramnivas.in/problems/ongoing-active-subscriptions-end-date</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/subscription-plan-expiry-display</loc>
+    <loc>https://queryforge.ramnivas.in/problems/subscription-plan-expiry-display</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/undelivered-in-transit-shipments</loc>
+    <loc>https://queryforge.ramnivas.in/problems/undelivered-in-transit-shipments</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/shipment-delivery-status-coalesce</loc>
+    <loc>https://queryforge.ramnivas.in/problems/shipment-delivery-status-coalesce</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/full-employee-name-concatenation</loc>
+    <loc>https://queryforge.ramnivas.in/problems/full-employee-name-concatenation</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/uppercase-department-names</loc>
+    <loc>https://queryforge.ramnivas.in/problems/uppercase-department-names</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/customer-email-domain-extraction</loc>
+    <loc>https://queryforge.ramnivas.in/problems/customer-email-domain-extraction</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/customer-name-length-check</loc>
+    <loc>https://queryforge.ramnivas.in/problems/customer-name-length-check</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/product-name-prefix-extraction</loc>
+    <loc>https://queryforge.ramnivas.in/problems/product-name-prefix-extraction</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/lowercase-product-names</loc>
+    <loc>https://queryforge.ramnivas.in/problems/lowercase-product-names</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/course-code-two-letter-prefix</loc>
+    <loc>https://queryforge.ramnivas.in/problems/course-code-two-letter-prefix</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/professor-title-prefix-removal</loc>
+    <loc>https://queryforge.ramnivas.in/problems/professor-title-prefix-removal</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/formatted-account-id-prefix</loc>
+    <loc>https://queryforge.ramnivas.in/problems/formatted-account-id-prefix</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/merchant-name-truncation</loc>
+    <loc>https://queryforge.ramnivas.in/problems/merchant-name-truncation</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/movie-title-word-search-with-like</loc>
+    <loc>https://queryforge.ramnivas.in/problems/movie-title-word-search-with-like</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/actor-initials-combination</loc>
+    <loc>https://queryforge.ramnivas.in/problems/actor-initials-combination</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/book-title-length-ordering</loc>
+    <loc>https://queryforge.ramnivas.in/problems/book-title-length-ordering</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/member-email-domain-grouping</loc>
+    <loc>https://queryforge.ramnivas.in/problems/member-email-domain-grouping</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/sanitize-user-email-spacing</loc>
+    <loc>https://queryforge.ramnivas.in/problems/sanitize-user-email-spacing</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/warehouse-code-generation</loc>
+    <loc>https://queryforge.ramnivas.in/problems/warehouse-code-generation</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/employee-hire-year-extraction</loc>
+    <loc>https://queryforge.ramnivas.in/problems/employee-hire-year-extraction</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/employees-hired-in-2021</loc>
+    <loc>https://queryforge.ramnivas.in/problems/employees-hired-in-2021</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/orders-by-calendar-month</loc>
+    <loc>https://queryforge.ramnivas.in/problems/orders-by-calendar-month</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/customer-signup-year</loc>
+    <loc>https://queryforge.ramnivas.in/problems/customer-signup-year</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/recent-orders-in-first-half-of-year</loc>
+    <loc>https://queryforge.ramnivas.in/problems/recent-orders-in-first-half-of-year</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/student-enrollment-year-tally</loc>
+    <loc>https://queryforge.ramnivas.in/problems/student-enrollment-year-tally</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/transactions-by-hour-of-day</loc>
+    <loc>https://queryforge.ramnivas.in/problems/transactions-by-hour-of-day</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/august-2023-transactions-total</loc>
+    <loc>https://queryforge.ramnivas.in/problems/august-2023-transactions-total</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/movies-released-in-21st-century</loc>
+    <loc>https://queryforge.ramnivas.in/problems/movies-released-in-21st-century</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/ratings-submitted-in-early-2023</loc>
+    <loc>https://queryforge.ramnivas.in/problems/ratings-submitted-in-early-2023</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/book-loan-duration-in-days</loc>
+    <loc>https://queryforge.ramnivas.in/problems/book-loan-duration-in-days</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/members-who-joined-in-2021</loc>
+    <loc>https://queryforge.ramnivas.in/problems/members-who-joined-in-2021</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/signups-by-calendar-month</loc>
+    <loc>https://queryforge.ramnivas.in/problems/signups-by-calendar-month</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/telemetry-events-on-may-1st-2023</loc>
+    <loc>https://queryforge.ramnivas.in/problems/telemetry-events-on-may-1st-2023</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/shipment-delivery-transit-days</loc>
+    <loc>https://queryforge.ramnivas.in/problems/shipment-delivery-transit-days</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/shipments-dispatched-in-early-august</loc>
+    <loc>https://queryforge.ramnivas.in/problems/shipments-dispatched-in-early-august</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/all-unique-office-and-department-cities</loc>
+    <loc>https://queryforge.ramnivas.in/problems/all-unique-office-and-department-cities</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/employees-and-project-contributors-union-all</loc>
+    <loc>https://queryforge.ramnivas.in/problems/employees-and-project-contributors-union-all</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/departments-with-budget-greater-than-800k-or-engineering</loc>
+    <loc>https://queryforge.ramnivas.in/problems/departments-with-budget-greater-than-800k-or-engineering</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/customer-cities-and-product-categories-set</loc>
+    <loc>https://queryforge.ramnivas.in/problems/customer-cities-and-product-categories-set</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/customers-with-orders-vs-reviews-union</loc>
+    <loc>https://queryforge.ramnivas.in/problems/customers-with-orders-vs-reviews-union</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/customers-who-ordered-but-never-reviewed-except</loc>
+    <loc>https://queryforge.ramnivas.in/problems/customers-who-ordered-but-never-reviewed-except</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/customers-who-both-ordered-and-reviewed-intersect</loc>
+    <loc>https://queryforge.ramnivas.in/problems/customers-who-both-ordered-and-reviewed-intersect</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/math-and-cs-students-union</loc>
+    <loc>https://queryforge.ramnivas.in/problems/math-and-cs-students-union</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/courses-with-cs-or-math-department-union</loc>
+    <loc>https://queryforge.ramnivas.in/problems/courses-with-cs-or-math-department-union</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/accounts-with-both-checking-and-savings-intersect</loc>
+    <loc>https://queryforge.ramnivas.in/problems/accounts-with-both-checking-and-savings-intersect</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/accounts-with-debit-but-no-credit-except</loc>
+    <loc>https://queryforge.ramnivas.in/problems/accounts-with-debit-but-no-credit-except</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/actor-countries-union-with-uk</loc>
+    <loc>https://queryforge.ramnivas.in/problems/actor-countries-union-with-uk</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/author-countries-and-publisher-cities</loc>
+    <loc>https://queryforge.ramnivas.in/problems/author-countries-and-publisher-cities</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/members-who-borrowed-tech-books-but-not-dystopian</loc>
+    <loc>https://queryforge.ramnivas.in/problems/members-who-borrowed-tech-books-but-not-dystopian</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/users-from-us-or-uk-union</loc>
+    <loc>https://queryforge.ramnivas.in/problems/users-from-us-or-uk-union</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/warehouse-cities-and-supplier-countries-set</loc>
+    <loc>https://queryforge.ramnivas.in/problems/warehouse-cities-and-supplier-countries-set</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/rank-employees-by-salary-overall</loc>
+    <loc>https://queryforge.ramnivas.in/problems/rank-employees-by-salary-overall</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/dense-rank-employees-by-salary</loc>
+    <loc>https://queryforge.ramnivas.in/problems/dense-rank-employees-by-salary</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/row-number-within-department</loc>
+    <loc>https://queryforge.ramnivas.in/problems/row-number-within-department</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/top-earner-in-each-department-via-window</loc>
+    <loc>https://queryforge.ramnivas.in/problems/top-earner-in-each-department-via-window</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/product-price-rank-in-category</loc>
+    <loc>https://queryforge.ramnivas.in/problems/product-price-rank-in-category</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/product-pricing-quartiles-ntile</loc>
+    <loc>https://queryforge.ramnivas.in/problems/product-pricing-quartiles-ntile</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/top-2-most-expensive-products-per-category</loc>
+    <loc>https://queryforge.ramnivas.in/problems/top-2-most-expensive-products-per-category</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/student-rank-in-course-by-score</loc>
+    <loc>https://queryforge.ramnivas.in/problems/student-rank-in-course-by-score</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/top-student-in-each-course</loc>
+    <loc>https://queryforge.ramnivas.in/problems/top-student-in-each-course</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/largest-transaction-per-account</loc>
+    <loc>https://queryforge.ramnivas.in/problems/largest-transaction-per-account</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/rank-accounts-by-balance</loc>
+    <loc>https://queryforge.ramnivas.in/problems/rank-accounts-by-balance</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/rank-movies-by-box-office-revenue</loc>
+    <loc>https://queryforge.ramnivas.in/problems/rank-movies-by-box-office-revenue</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/top-movie-in-each-genre</loc>
+    <loc>https://queryforge.ramnivas.in/problems/top-movie-in-each-genre</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/rank-books-by-page-count-per-genre</loc>
+    <loc>https://queryforge.ramnivas.in/problems/rank-books-by-page-count-per-genre</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/longest-book-per-publisher</loc>
+    <loc>https://queryforge.ramnivas.in/problems/longest-book-per-publisher</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/rank-users-by-telemetry-event-count</loc>
+    <loc>https://queryforge.ramnivas.in/problems/rank-users-by-telemetry-event-count</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/largest-inventory-item-per-warehouse</loc>
+    <loc>https://queryforge.ramnivas.in/problems/largest-inventory-item-per-warehouse</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/rank-suppliers-by-vendor-rating</loc>
+    <loc>https://queryforge.ramnivas.in/problems/rank-suppliers-by-vendor-rating</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/salary-comparison-with-previous-colleague-lag</loc>
+    <loc>https://queryforge.ramnivas.in/problems/salary-comparison-with-previous-colleague-lag</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/salary-comparison-with-next-colleague-lead</loc>
+    <loc>https://queryforge.ramnivas.in/problems/salary-comparison-with-next-colleague-lead</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/running-total-payroll-by-hire-date</loc>
+    <loc>https://queryforge.ramnivas.in/problems/running-total-payroll-by-hire-date</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/employee-salary-increase-vs-prior-year</loc>
+    <loc>https://queryforge.ramnivas.in/problems/employee-salary-increase-vs-prior-year</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/running-total-order-revenue</loc>
+    <loc>https://queryforge.ramnivas.in/problems/running-total-order-revenue</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/time-between-consecutive-orders-per-customer</loc>
+    <loc>https://queryforge.ramnivas.in/problems/time-between-consecutive-orders-per-customer</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/running-average-product-price-in-category</loc>
+    <loc>https://queryforge.ramnivas.in/problems/running-average-product-price-in-category</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/previous-transaction-amount-per-account-lag</loc>
+    <loc>https://queryforge.ramnivas.in/problems/previous-transaction-amount-per-account-lag</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/next-transaction-date-per-account-lead</loc>
+    <loc>https://queryforge.ramnivas.in/problems/next-transaction-date-per-account-lead</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/running-balance-of-account-transactions</loc>
+    <loc>https://queryforge.ramnivas.in/problems/running-balance-of-account-transactions</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/movie-release-sequence-lag</loc>
+    <loc>https://queryforge.ramnivas.in/problems/movie-release-sequence-lag</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/cumulative-box-office-by-release-year</loc>
+    <loc>https://queryforge.ramnivas.in/problems/cumulative-box-office-by-release-year</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/previous-book-loan-by-member-lag</loc>
+    <loc>https://queryforge.ramnivas.in/problems/previous-book-loan-by-member-lag</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/running-total-library-books-by-page-count</loc>
+    <loc>https://queryforge.ramnivas.in/problems/running-total-library-books-by-page-count</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/previous-telemetry-event-name-lag</loc>
+    <loc>https://queryforge.ramnivas.in/problems/previous-telemetry-event-name-lag</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/next-telemetry-event-name-lead</loc>
+    <loc>https://queryforge.ramnivas.in/problems/next-telemetry-event-name-lead</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/running-freight-shipping-cost-by-dispatch-date</loc>
+    <loc>https://queryforge.ramnivas.in/problems/running-freight-shipping-cost-by-dispatch-date</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/shipping-cost-difference-vs-prior-shipment</loc>
+    <loc>https://queryforge.ramnivas.in/problems/shipping-cost-difference-vs-prior-shipment</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/find-locations-hosting-multiple-departments</loc>
+    <loc>https://queryforge.ramnivas.in/problems/find-locations-hosting-multiple-departments</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/find-duplicate-employee-last-names</loc>
+    <loc>https://queryforge.ramnivas.in/problems/find-duplicate-employee-last-names</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/products-ordered-across-multiple-orders</loc>
+    <loc>https://queryforge.ramnivas.in/problems/products-ordered-across-multiple-orders</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/customers-with-identical-country-and-city</loc>
+    <loc>https://queryforge.ramnivas.in/problems/customers-with-identical-country-and-city</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/students-enrolled-in-same-course-multiple-times</loc>
+    <loc>https://queryforge.ramnivas.in/problems/students-enrolled-in-same-course-multiple-times</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/courses-with-duplicate-credits-weighting</loc>
+    <loc>https://queryforge.ramnivas.in/problems/courses-with-duplicate-credits-weighting</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/accounts-with-same-opening-date</loc>
+    <loc>https://queryforge.ramnivas.in/problems/accounts-with-same-opening-date</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/transactions-with-duplicate-amounts-on-same-account</loc>
+    <loc>https://queryforge.ramnivas.in/problems/transactions-with-duplicate-amounts-on-same-account</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/actors-born-in-same-birth-year</loc>
+    <loc>https://queryforge.ramnivas.in/problems/actors-born-in-same-birth-year</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/movies-with-identical-release-year</loc>
+    <loc>https://queryforge.ramnivas.in/problems/movies-with-identical-release-year</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/authors-from-same-country</loc>
+    <loc>https://queryforge.ramnivas.in/problems/authors-from-same-country</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/members-who-borrowed-multiple-books-on-same-date</loc>
+    <loc>https://queryforge.ramnivas.in/problems/members-who-borrowed-multiple-books-on-same-date</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/users-sharing-same-signup-date</loc>
+    <loc>https://queryforge.ramnivas.in/problems/users-sharing-same-signup-date</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/users-with-duplicate-subscription-plans</loc>
+    <loc>https://queryforge.ramnivas.in/problems/users-with-duplicate-subscription-plans</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/suppliers-sharing-the-same-country</loc>
+    <loc>https://queryforge.ramnivas.in/problems/suppliers-sharing-the-same-country</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/shipments-routed-to-same-destination-city</loc>
+    <loc>https://queryforge.ramnivas.in/problems/shipments-routed-to-same-destination-city</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/department-budget-utilization-ratio</loc>
+    <loc>https://queryforge.ramnivas.in/problems/department-budget-utilization-ratio</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/employee-bonus-percentage-of-base-salary</loc>
+    <loc>https://queryforge.ramnivas.in/problems/employee-bonus-percentage-of-base-salary</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/average-order-value-aov</loc>
+    <loc>https://queryforge.ramnivas.in/problems/average-order-value-aov</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/customer-lifetime-value-ltv-top-customers</loc>
+    <loc>https://queryforge.ramnivas.in/problems/customer-lifetime-value-ltv-top-customers</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/product-profit-margin-percentage</loc>
+    <loc>https://queryforge.ramnivas.in/problems/product-profit-margin-percentage</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/order-cancellation-rate-percentage</loc>
+    <loc>https://queryforge.ramnivas.in/problems/order-cancellation-rate-percentage</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/computer-science-faculty-and-student-counts</loc>
+    <loc>https://queryforge.ramnivas.in/problems/computer-science-faculty-and-student-counts</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/fraud-incident-rate-percentage</loc>
+    <loc>https://queryforge.ramnivas.in/problems/fraud-incident-rate-percentage</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/debit-vs-credit-transaction-volume</loc>
+    <loc>https://queryforge.ramnivas.in/problems/debit-vs-credit-transaction-volume</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/film-roi-return-on-investment-percentage</loc>
+    <loc>https://queryforge.ramnivas.in/problems/film-roi-return-on-investment-percentage</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/average-rating-per-genre</loc>
+    <loc>https://queryforge.ramnivas.in/problems/average-rating-per-genre</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/book-loan-counts-across-catalog</loc>
+    <loc>https://queryforge.ramnivas.in/problems/book-loan-counts-across-catalog</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/saas-subscription-churn-rate-percentage</loc>
+    <loc>https://queryforge.ramnivas.in/problems/saas-subscription-churn-rate-percentage</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/average-revenue-per-user-arpu</loc>
+    <loc>https://queryforge.ramnivas.in/problems/average-revenue-per-user-arpu</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/acquisition-leads-and-paying-users-by-channel</loc>
+    <loc>https://queryforge.ramnivas.in/problems/acquisition-leads-and-paying-users-by-channel</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/warehouse-capacity-utilization-rate</loc>
+    <loc>https://queryforge.ramnivas.in/problems/warehouse-capacity-utilization-rate</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/freight-shipping-cost-per-day-of-transit</loc>
+    <loc>https://queryforge.ramnivas.in/problems/freight-shipping-cost-per-day-of-transit</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/inventory-reorder-urgency-score</loc>
+    <loc>https://queryforge.ramnivas.in/problems/inventory-reorder-urgency-score</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/second-highest-salary</loc>
+    <loc>https://queryforge.ramnivas.in/problems/second-highest-salary</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/employees-earning-more-than-their-manager</loc>
+    <loc>https://queryforge.ramnivas.in/problems/employees-earning-more-than-their-manager</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/department-top-three-salaries</loc>
+    <loc>https://queryforge.ramnivas.in/problems/department-top-three-salaries</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/canonical-customer-ids-by-email</loc>
+    <loc>https://queryforge.ramnivas.in/problems/canonical-customer-ids-by-email</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/nth-highest-salary-without-limit</loc>
+    <loc>https://queryforge.ramnivas.in/problems/nth-highest-salary-without-limit</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/consecutive-transactions-within-3-days</loc>
+    <loc>https://queryforge.ramnivas.in/problems/consecutive-transactions-within-3-days</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/customers-ordering-multiple-computer-products</loc>
+    <loc>https://queryforge.ramnivas.in/problems/customers-ordering-multiple-computer-products</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/students-with-all-a-grades</loc>
+    <loc>https://queryforge.ramnivas.in/problems/students-with-all-a-grades</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/courses-with-multiple-cs-student-enrollments</loc>
+    <loc>https://queryforge.ramnivas.in/problems/courses-with-multiple-cs-student-enrollments</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/exchange-seats-puzzle</loc>
+    <loc>https://queryforge.ramnivas.in/problems/exchange-seats-puzzle</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/bank-account-median-balance-approximator</loc>
+    <loc>https://queryforge.ramnivas.in/problems/bank-account-median-balance-approximator</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/peak-transaction-volume-day</loc>
+    <loc>https://queryforge.ramnivas.in/problems/peak-transaction-volume-day</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/actors-appearing-in-multiple-movies</loc>
+    <loc>https://queryforge.ramnivas.in/problems/actors-appearing-in-multiple-movies</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/most-borrowed-author-by-total-loans</loc>
+    <loc>https://queryforge.ramnivas.in/problems/most-borrowed-author-by-total-loans</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/longest-overdue-unreturned-book</loc>
+    <loc>https://queryforge.ramnivas.in/problems/longest-overdue-unreturned-book</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/power-user-feature-adoption</loc>
+    <loc>https://queryforge.ramnivas.in/problems/power-user-feature-adoption</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/high-risk-delayed-freight-shipments</loc>
+    <loc>https://queryforge.ramnivas.in/problems/high-risk-delayed-freight-shipments</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/supplier-single-point-of-failure-spof</loc>
+    <loc>https://queryforge.ramnivas.in/problems/supplier-single-point-of-failure-spof</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/department-top-2-unique-salaries-dense-rank</loc>
+    <loc>https://queryforge.ramnivas.in/problems/department-top-2-unique-salaries-dense-rank</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/year-over-year-total-compensation-growth-lag</loc>
+    <loc>https://queryforge.ramnivas.in/problems/year-over-year-total-compensation-growth-lag</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/department-payroll-share-headcount-efficiency-cte</loc>
+    <loc>https://queryforge.ramnivas.in/problems/department-payroll-share-headcount-efficiency-cte</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/employees-earning-above-department-average-q-336</loc>
+    <loc>https://queryforge.ramnivas.in/problems/employees-earning-above-department-average-q-336</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/over-allocated-cross-project-engineers</loc>
+    <loc>https://queryforge.ramnivas.in/problems/over-allocated-cross-project-engineers</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/customer-purchase-cadence-days-between-orders-lag</loc>
+    <loc>https://queryforge.ramnivas.in/problems/customer-purchase-cadence-days-between-orders-lag</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/product-gross-margin-profit-contribution-rank</loc>
+    <loc>https://queryforge.ramnivas.in/problems/product-gross-margin-profit-contribution-rank</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/cumulative-customer-lifetime-spend-running-total</loc>
+    <loc>https://queryforge.ramnivas.in/problems/cumulative-customer-lifetime-spend-running-total</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/verified-buyers-vs-unverified-product-reviewers</loc>
+    <loc>https://queryforge.ramnivas.in/problems/verified-buyers-vs-unverified-product-reviewers</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/category-revenue-share-of-total-gmv-window-ratio</loc>
+    <loc>https://queryforge.ramnivas.in/problems/category-revenue-share-of-total-gmv-window-ratio</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/rapid-duplicate-charge-velocity-anomaly-detection-lag</loc>
+    <loc>https://queryforge.ramnivas.in/problems/rapid-duplicate-charge-velocity-anomaly-detection-lag</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/account-net-cashflow-signed-running-ledger</loc>
+    <loc>https://queryforge.ramnivas.in/problems/account-net-cashflow-signed-running-ledger</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/customer-debt-to-liquidity-risk-ratio</loc>
+    <loc>https://queryforge.ramnivas.in/problems/customer-debt-to-liquidity-risk-ratio</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/merchant-category-share-of-wallet-per-account</loc>
+    <loc>https://queryforge.ramnivas.in/problems/merchant-category-share-of-wallet-per-account</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/high-value-outlier-transactions-2x-account-average</loc>
+    <loc>https://queryforge.ramnivas.in/problems/high-value-outlier-transactions-2x-account-average</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/user-session-event-sequencing-lead</loc>
+    <loc>https://queryforge.ramnivas.in/problems/user-session-event-sequencing-lead</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/acquisition-channel-mrr-paid-conversion-rate</loc>
+    <loc>https://queryforge.ramnivas.in/problems/acquisition-channel-mrr-paid-conversion-rate</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/free-to-paid-tier-upgrade-users-multi-subscription-history</loc>
+    <loc>https://queryforge.ramnivas.in/problems/free-to-paid-tier-upgrade-users-multi-subscription-history</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/silent-signups-zero-telemetry-events</loc>
+    <loc>https://queryforge.ramnivas.in/problems/silent-signups-zero-telemetry-events</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/subscription-churn-duration-in-days</loc>
+    <loc>https://queryforge.ramnivas.in/problems/subscription-churn-duration-in-days</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/blockbuster-roi-multiple-genre-rank-window-ranking</loc>
+    <loc>https://queryforge.ramnivas.in/problems/blockbuster-roi-multiple-genre-rank-window-ranking</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/lead-role-box-office-bankability-by-actor</loc>
+    <loc>https://queryforge.ramnivas.in/problems/lead-role-box-office-bankability-by-actor</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/movies-outperforming-genre-audience-score-benchmark</loc>
+    <loc>https://queryforge.ramnivas.in/problems/movies-outperforming-genre-audience-score-benchmark</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/runtime-quartile-bucketing-ntile-window</loc>
+    <loc>https://queryforge.ramnivas.in/problems/runtime-quartile-bucketing-ntile-window</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/course-valedictorian-top-scorer-per-course-row-number</loc>
+    <loc>https://queryforge.ramnivas.in/problems/course-valedictorian-top-scorer-per-course-row-number</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/student-credit-weighted-gpa-calculation</loc>
+    <loc>https://queryforge.ramnivas.in/problems/student-credit-weighted-gpa-calculation</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/student-term-over-term-grade-progression-fall-2022-vs-spring-2023</loc>
+    <loc>https://queryforge.ramnivas.in/problems/student-term-over-term-grade-progression-fall-2022-vs-spring-2023</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/faculty-teaching-load-enrolled-student-reach</loc>
+    <loc>https://queryforge.ramnivas.in/problems/faculty-teaching-load-enrolled-student-reach</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/real-time-book-copy-availability-utilization-rate</loc>
+    <loc>https://queryforge.ramnivas.in/problems/real-time-book-copy-availability-utilization-rate</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/completed-loan-borrowing-duration-vs-due-date-slack</loc>
+    <loc>https://queryforge.ramnivas.in/problems/completed-loan-borrowing-duration-vs-due-date-slack</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/patron-genre-diversity-total-pages-read</loc>
+    <loc>https://queryforge.ramnivas.in/problems/patron-genre-diversity-total-pages-read</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/author-page-volume-ranking-within-country</loc>
+    <loc>https://queryforge.ramnivas.in/problems/author-page-volume-ranking-within-country</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/warehouse-inventory-deficit-restock-urgency-rank</loc>
+    <loc>https://queryforge.ramnivas.in/problems/warehouse-inventory-deficit-restock-urgency-rank</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/carrier-transit-time-on-time-delivery-scorecard</loc>
+    <loc>https://queryforge.ramnivas.in/problems/carrier-transit-time-on-time-delivery-scorecard</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/origin-warehouse-freight-spend-share-shipment-volume</loc>
+    <loc>https://queryforge.ramnivas.in/problems/origin-warehouse-freight-spend-share-shipment-volume</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://example.invalid/problems/supplier-inventory-concentration-reliability-index</loc>
+    <loc>https://queryforge.ramnivas.in/problems/supplier-inventory-concentration-reliability-index</loc>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
