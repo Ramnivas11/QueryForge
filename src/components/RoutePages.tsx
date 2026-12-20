@@ -139,9 +139,9 @@ export const PrivacyPolicyPage: React.FC = () => {
             </p>
             <p className="text-[11px]">
               See{' '}
-              <a href="https://vercel.com/docs/analytics/privacy-policy" className="underline underline-offset-2" target="_blank" rel="noreferrer">Vercel Analytics privacy details</a>{' '}
+              <a href="https://vercel.com/docs/analytics/privacy-policy" className="underline underline-offset-2" target="_blank" rel="noopener noreferrer">Vercel Analytics privacy details</a>{' '}
               and{' '}
-              <a href="https://vercel.com/docs/speed-insights" className="underline underline-offset-2" target="_blank" rel="noreferrer">Vercel Speed Insights</a>.
+              <a href="https://vercel.com/docs/speed-insights" className="underline underline-offset-2" target="_blank" rel="noopener noreferrer">Vercel Speed Insights</a>.
             </p>
           </div>
         </section>
