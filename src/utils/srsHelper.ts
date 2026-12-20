@@ -427,6 +427,7 @@ export function validateAndParseBackupJson(
       };
     }
     cleanSchedule[qId] = {
+      questionId: qId,
       intervalDays: srs.intervalDays as 1 | 3 | 7 | 21,
       nextReviewAt: srs.nextReviewAt,
       lastReviewedAt:
