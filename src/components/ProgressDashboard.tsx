@@ -8,6 +8,7 @@ import {
   Topic,
 } from '../types/sql';
 import {
+  MAX_BACKUP_FILE_BYTES,
   validateAndParseBackupJson,
   getDueReviewQuestionIds,
 } from '../utils/srsHelper';
@@ -365,6 +366,17 @@ export const ProgressDashboard: React.FC<ProgressDashboardProps> = React.memo(({
   const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (!file) return;
+
+    if (file.size > MAX_BACKUP_FILE_BYTES) {
+      setImportFeedback({
+        type: 'error',
+        message: `Backup file is too large (${(file.size / (1024 * 1024)).toFixed(1)} MB). Maximum allowed size is 5 MB.`,
+      });
+      if (fileInputRef.current) {
+        fileInputRef.current.value = '';
+      }
+      return;
+    }
 
     const reader = new FileReader();
     reader.onload = () => {

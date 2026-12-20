@@ -37,7 +37,10 @@ import {
 import { PWAInstallButton } from './PWAInstallButton';
 import { OfflineIndicator } from './OfflineIndicator';
 import { calculateStreakBonus } from '../utils/speedRunHelper';
-import { validateAndParseBackupJson } from '../utils/srsHelper';
+import {
+  MAX_BACKUP_FILE_BYTES,
+  validateAndParseBackupJson,
+} from '../utils/srsHelper';
 import { AnvilSparkIcon, DifficultyHeat } from './ForgeUI';
 
 export type ViewLayout = 'split' | 'editor' | 'problem';
@@ -130,6 +133,17 @@ export const Navbar: React.FC<NavbarProps> = React.memo(({
   const handleFileImport = (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (!file || !onImportBackup) return;
+
+    if (file.size > MAX_BACKUP_FILE_BYTES) {
+      setBackupNotice(
+        `Backup file is too large (${(file.size / (1024 * 1024)).toFixed(1)} MB). Maximum allowed size is 5 MB.`
+      );
+      setTimeout(() => setBackupNotice(null), 4000);
+      if (fileInputRef.current) {
+        fileInputRef.current.value = '';
+      }
+      return;
+    }
 
     const reader = new FileReader();
     reader.onload = () => {

@@ -135,8 +135,89 @@ export function buildBackupPayload(params: {
   };
 }
 
+export const MAX_BACKUP_FILE_BYTES = 5 * 1024 * 1024;
+const MAX_BACKUP_ARRAY_LENGTH = 5000;
+const MAX_BACKUP_HIGH_SCORES = 500;
+const MAX_BACKUP_MAP_ENTRIES = 5000;
+const MAX_DRAFT_LENGTH = 100_000;
+
+const ALLOWED_BACKUP_TOP_LEVEL_KEYS = new Set([
+  'version',
+  'exportedAt',
+  'solvedIds',
+  'drafts',
+  'attempts',
+  'highScores',
+  'reviewSchedule',
+]);
+
+const FORBIDDEN_KEYS = new Set(['__proto__', 'constructor', 'prototype']);
+
+const VALID_SPEED_RUN_GRADES = new Set([
+  'S-Tier',
+  'A-Tier',
+  'B-Tier',
+  'C-Tier',
+  'D-Tier',
+]);
+
 function isPlainObject(val: unknown): val is Record<string, unknown> {
   return Boolean(val) && typeof val === 'object' && !Array.isArray(val);
+}
+
+function isValidHighScore(entry: unknown): entry is SpeedRunHighScore {
+  if (!isPlainObject(entry)) return false;
+  if (
+    typeof entry.score !== 'number' ||
+    !Number.isFinite(entry.score) ||
+    entry.score < 0 ||
+    entry.score > 1_000_000
+  ) {
+    return false;
+  }
+  if (
+    typeof entry.solvedCount !== 'number' ||
+    !Number.isInteger(entry.solvedCount) ||
+    entry.solvedCount < 0 ||
+    entry.solvedCount > 1000
+  ) {
+    return false;
+  }
+  if (
+    typeof entry.totalQuestions !== 'number' ||
+    !Number.isInteger(entry.totalQuestions) ||
+    entry.totalQuestions < 1 ||
+    entry.totalQuestions > 1000
+  ) {
+    return false;
+  }
+  if (
+    typeof entry.timeSpentSeconds !== 'number' ||
+    !Number.isFinite(entry.timeSpentSeconds) ||
+    entry.timeSpentSeconds < 0 ||
+    entry.timeSpentSeconds > 86_400
+  ) {
+    return false;
+  }
+  if (
+    typeof entry.maxStreak !== 'number' ||
+    !Number.isInteger(entry.maxStreak) ||
+    entry.maxStreak < 0 ||
+    entry.maxStreak > 1000
+  ) {
+    return false;
+  }
+  if (typeof entry.grade !== 'string' || !VALID_SPEED_RUN_GRADES.has(entry.grade)) {
+    return false;
+  }
+  if (
+    typeof entry.achievedAt !== 'string' ||
+    entry.achievedAt.length === 0 ||
+    entry.achievedAt.length > 64
+  ) {
+    return false;
+  }
+  return true;
 }
 
 /**
@@ -145,15 +226,37 @@ function isPlainObject(val: unknown): val is Record<string, unknown> {
 export function validateAndParseBackupJson(
   jsonText: string
 ): { ok: true; data: QueryForgeBackupData } | { ok: false; error: string } {
+  const byteLength = new TextEncoder().encode(jsonText).length;
+  if (byteLength > MAX_BACKUP_FILE_BYTES) {
+    return {
+      ok: false,
+      error: `Backup file is too large (${(byteLength / (1024 * 1024)).toFixed(1)} MB). Maximum allowed size is 5 MB.`,
+    };
+  }
+
   let parsed: unknown;
   try {
-    parsed = JSON.parse(jsonText);
+    parsed = JSON.parse(jsonText, (key, value) => {
+      if (FORBIDDEN_KEYS.has(key)) {
+        return undefined;
+      }
+      return value;
+    });
   } catch {
     return { ok: false, error: 'Invalid JSON file format.' };
   }
 
   if (!isPlainObject(parsed)) {
     return { ok: false, error: 'Backup root must be a JSON object.' };
+  }
+
+  for (const key of Object.keys(parsed)) {
+    if (!ALLOWED_BACKUP_TOP_LEVEL_KEYS.has(key)) {
+      return {
+        ok: false,
+        error: `Invalid backup: unexpected top-level key "${key}".`,
+      };
+    }
   }
 
   if (parsed.version !== 1) {
@@ -165,13 +268,26 @@ export function validateAndParseBackupJson(
     };
   }
 
-  if (
-    !Array.isArray(parsed.solvedIds) ||
-    !parsed.solvedIds.every((id) => typeof id === 'string')
-  ) {
+  if (!Array.isArray(parsed.solvedIds)) {
     return {
       ok: false,
       error: 'Invalid backup: "solvedIds" must be an array of strings.',
+    };
+  }
+  if (parsed.solvedIds.length > MAX_BACKUP_ARRAY_LENGTH) {
+    return {
+      ok: false,
+      error: `Invalid backup: "solvedIds" exceeds maximum length of ${MAX_BACKUP_ARRAY_LENGTH}.`,
+    };
+  }
+  if (
+    !parsed.solvedIds.every(
+      (id) => typeof id === 'string' && id.length > 0 && id.length <= 128
+    )
+  ) {
+    return {
+      ok: false,
+      error: 'Invalid backup: "solvedIds" must contain non-empty strings.',
     };
   }
 
@@ -181,13 +297,23 @@ export function validateAndParseBackupJson(
       error: 'Invalid backup: "drafts" must be a key-value map.',
     };
   }
-  for (const [k, v] of Object.entries(parsed.drafts)) {
-    if (typeof k !== 'string' || typeof v !== 'string') {
+  const draftEntries = Object.entries(parsed.drafts);
+  if (draftEntries.length > MAX_BACKUP_MAP_ENTRIES) {
+    return {
+      ok: false,
+      error: `Invalid backup: "drafts" exceeds maximum of ${MAX_BACKUP_MAP_ENTRIES} entries.`,
+    };
+  }
+  const cleanDrafts: Record<string, string> = {};
+  for (const [k, v] of draftEntries) {
+    if (FORBIDDEN_KEYS.has(k)) continue;
+    if (typeof k !== 'string' || typeof v !== 'string' || v.length > MAX_DRAFT_LENGTH) {
       return {
         ok: false,
-        error: 'Invalid backup: "drafts" values must be strings.',
+        error: 'Invalid backup: "drafts" values must be strings within size limits.',
       };
     }
+    cleanDrafts[k] = v;
   }
 
   if (!isPlainObject(parsed.attempts)) {
@@ -196,14 +322,47 @@ export function validateAndParseBackupJson(
       error: 'Invalid backup: "attempts" must be a key-value object.',
     };
   }
-  for (const [, rec] of Object.entries(parsed.attempts)) {
-    if (!isPlainObject(rec) || typeof rec.attempts !== 'number') {
+  const attemptEntries = Object.entries(parsed.attempts);
+  if (attemptEntries.length > MAX_BACKUP_MAP_ENTRIES) {
+    return {
+      ok: false,
+      error: `Invalid backup: "attempts" exceeds maximum of ${MAX_BACKUP_MAP_ENTRIES} entries.`,
+    };
+  }
+  const cleanAttempts: AttemptsMap = {};
+  for (const [qId, rec] of attemptEntries) {
+    if (FORBIDDEN_KEYS.has(qId)) continue;
+    if (
+      !isPlainObject(rec) ||
+      typeof rec.attempts !== 'number' ||
+      !Number.isFinite(rec.attempts) ||
+      rec.attempts < 0
+    ) {
       return {
         ok: false,
         error:
-          'Invalid backup: each entry in "attempts" must contain a numeric "attempts" count.',
+          'Invalid backup: each entry in "attempts" must contain a non-negative numeric "attempts" count.',
       };
     }
+    const cleanRec: AttemptsMap[string] = { attempts: rec.attempts };
+    if (typeof rec.solvedAt === 'string' && rec.solvedAt.length <= 64) {
+      cleanRec.solvedAt = rec.solvedAt;
+    }
+    if (
+      typeof rec.bestSeconds === 'number' &&
+      Number.isFinite(rec.bestSeconds) &&
+      rec.bestSeconds >= 0
+    ) {
+      cleanRec.bestSeconds = rec.bestSeconds;
+    }
+    if (
+      typeof rec.totalSolveSeconds === 'number' &&
+      Number.isFinite(rec.totalSolveSeconds) &&
+      rec.totalSolveSeconds >= 0
+    ) {
+      cleanRec.totalSolveSeconds = rec.totalSolveSeconds;
+    }
+    cleanAttempts[qId] = cleanRec;
   }
 
   if (!Array.isArray(parsed.highScores)) {
@@ -212,6 +371,31 @@ export function validateAndParseBackupJson(
       error: 'Invalid backup: "highScores" must be an array.',
     };
   }
+  if (parsed.highScores.length > MAX_BACKUP_HIGH_SCORES) {
+    return {
+      ok: false,
+      error: `Invalid backup: "highScores" exceeds maximum length of ${MAX_BACKUP_HIGH_SCORES}.`,
+    };
+  }
+  const cleanHighScores: SpeedRunHighScore[] = [];
+  for (let i = 0; i < parsed.highScores.length; i++) {
+    const entry = parsed.highScores[i];
+    if (!isValidHighScore(entry)) {
+      return {
+        ok: false,
+        error: `Invalid backup: malformed "highScores" entry at index ${i}.`,
+      };
+    }
+    cleanHighScores.push({
+      score: entry.score,
+      solvedCount: entry.solvedCount,
+      totalQuestions: entry.totalQuestions,
+      timeSpentSeconds: entry.timeSpentSeconds,
+      maxStreak: entry.maxStreak,
+      grade: entry.grade,
+      achievedAt: entry.achievedAt,
+    });
+  }
 
   if (!isPlainObject(parsed.reviewSchedule)) {
     return {
@@ -219,18 +403,37 @@ export function validateAndParseBackupJson(
       error: 'Invalid backup: "reviewSchedule" must be an object.',
     };
   }
-  for (const [qId, srs] of Object.entries(parsed.reviewSchedule)) {
+  const scheduleEntries = Object.entries(parsed.reviewSchedule);
+  if (scheduleEntries.length > MAX_BACKUP_MAP_ENTRIES) {
+    return {
+      ok: false,
+      error: `Invalid backup: "reviewSchedule" exceeds maximum of ${MAX_BACKUP_MAP_ENTRIES} entries.`,
+    };
+  }
+  const cleanSchedule: SrsScheduleMap = {};
+  for (const [qId, srs] of scheduleEntries) {
+    if (FORBIDDEN_KEYS.has(qId)) continue;
     if (
       !isPlainObject(srs) ||
       typeof srs.intervalDays !== 'number' ||
       ![1, 3, 7, 21].includes(srs.intervalDays) ||
-      typeof srs.nextReviewAt !== 'number'
+      typeof srs.nextReviewAt !== 'number' ||
+      !Number.isFinite(srs.nextReviewAt) ||
+      srs.nextReviewAt < 0
     ) {
       return {
         ok: false,
         error: `Invalid backup: malformed reviewSchedule record for "${qId}".`,
       };
     }
+    cleanSchedule[qId] = {
+      intervalDays: srs.intervalDays as 1 | 3 | 7 | 21,
+      nextReviewAt: srs.nextReviewAt,
+      lastReviewedAt:
+        typeof srs.lastReviewedAt === 'number' && Number.isFinite(srs.lastReviewedAt)
+          ? srs.lastReviewedAt
+          : Date.now(),
+    };
   }
 
   return {
@@ -238,14 +441,14 @@ export function validateAndParseBackupJson(
     data: {
       version: 1,
       exportedAt:
-        typeof parsed.exportedAt === 'string'
+        typeof parsed.exportedAt === 'string' && parsed.exportedAt.length <= 64
           ? parsed.exportedAt
           : new Date().toISOString(),
-      solvedIds: parsed.solvedIds as string[],
-      drafts: parsed.drafts as Record<string, string>,
-      attempts: parsed.attempts as AttemptsMap,
-      highScores: parsed.highScores as SpeedRunHighScore[],
-      reviewSchedule: parsed.reviewSchedule as SrsScheduleMap,
+      solvedIds: [...parsed.solvedIds] as string[],
+      drafts: cleanDrafts,
+      attempts: cleanAttempts,
+      highScores: cleanHighScores,
+      reviewSchedule: cleanSchedule,
     },
   };
 }
