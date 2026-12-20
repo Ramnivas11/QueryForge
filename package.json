@@ -7,11 +7,11 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "https://github.com/<OWNER>/QueryForge.git"
+    "url": "https://github.com/Ramnivas11/QueryForge.git"
   },
-  "homepage": "https://github.com/<OWNER>/QueryForge#readme",
+  "homepage": "https://github.com/Ramnivas11/QueryForge#readme",
   "bugs": {
-    "url": "https://github.com/<OWNER>/QueryForge/issues"
+    "url": "https://github.com/Ramnivas11/QueryForge/issues"
   },
   "keywords": [
     "sql",
