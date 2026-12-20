@@ -1,0 +1,68 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Production Build Outputs & Local Caches
+dist/
+dist-ssr/
+dev-dist/
+build/
+out/
+.cache/
+coverage/
+.lighthouseci/
+*.tsbuildinfo
+scripts/generated/
+
+# Environment variables, credentials & API keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+credentials.json
+secrets/
+
+# Internal editor/tool files, prompts, and plans
+metadata.json
+*.plan
+*.prompt
+.gemini/
+.claude/
+.cursor/
+
+# Markdown documentation files (keep public repo docs and templates)
+*.md
+*.markdown
+!README.md
+!CONTRIBUTING.md
+!CODE_OF_CONDUCT.md
+!SECURITY.md
+!THIRD_PARTY.md
+!CONTENT_POLICY.md
+!docs/**/*.md
+!.github/**/*.md
+
+# Operating System & IDE junk
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+[Dd]esktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+*.log
+logs/
