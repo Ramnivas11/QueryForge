@@ -1,0 +1,701 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, Cambria, 'Times New Roman', Times, serif;
+  --font-sans: 'Instrument Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Architectural Radii: 0px for sm/md/lg, 2px for xl/2xl */
+  --radius-xs: 0px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 2px;
+  --radius-2xl: 2px;
+
+  /* Hard Offset Ink Shadows */
+  --shadow-xs: 2px 2px 0 rgba(20, 17, 14, 0.28);
+  --shadow-sm: 3px 3px 0 rgba(20, 17, 14, 0.34);
+  --shadow-md: 3px 3px 0 rgba(20, 17, 14, 0.36);
+  --shadow-lg: 4px 4px 0 rgba(20, 17, 14, 0.42);
+  --shadow-xl: 4px 4px 0 rgba(20, 17, 14, 0.48);
+  --shadow-2xl: 5px 5px 0 rgba(20, 17, 14, 0.56);
+
+  /* Semantic Warm Paper Cream (leaves standard Tailwind white intact) */
+  --color-paper: #fffbf2;
+
+  /* Semantic Warm Paper & Ink Neutral Scale (leaves standard Tailwind zinc intact) */
+  --color-ink-50: #f6f0e2;
+  --color-ink-100: #efe7d6;
+  --color-ink-200: #d9cfbb;
+  --color-ink-300: #c4b89f;
+  --color-ink-400: #9f927e;
+  --color-ink-500: #8a7e6b;
+  --color-ink-600: #695e4e;
+  --color-ink-700: #4c4134;
+  --color-ink-800: #3a3027;
+  --color-ink-900: #1c1712;
+  --color-ink-950: #14110e;
+
+  /* Semantic Flame Accent Scale (#ff5a1f, leaves standard Tailwind amber intact) */
+  --color-flame-50: #fff2eb;
+  --color-flame-100: #ffe0d1;
+  --color-flame-200: #ffc0a3;
+  --color-flame-300: #ff9466;
+  --color-flame-400: #ff7a2f;
+  --color-flame-500: #ff5a1f;
+  --color-flame-600: #e04a12;
+  --color-flame-700: #b83a0b;
+  --color-flame-800: #8f2d08;
+  --color-flame-900: #6b2206;
+  --color-flame-950: #3d1203;
+
+  /* Semantic Olive Success Scale (#6a9f3f, leaves standard Tailwind emerald intact) */
+  --color-olive-50: #f2f7ec;
+  --color-olive-100: #dfedd3;
+  --color-olive-200: #c2deab;
+  --color-olive-300: #9bc879;
+  --color-olive-400: #7eb552;
+  --color-olive-500: #6a9f3f;
+  --color-olive-600: #558230;
+  --color-olive-700: #426625;
+  --color-olive-800: #344f1e;
+  --color-olive-900: #273c17;
+  --color-olive-950: #16230c;
+
+  /* Semantic Crimson Error Scale (#d9432f, leaves standard Tailwind rose intact) */
+  --color-crimson-50: #fdf0ee;
+  --color-crimson-100: #faddd8;
+  --color-crimson-200: #f4bbb2;
+  --color-crimson-300: #ec8e80;
+  --color-crimson-400: #e36350;
+  --color-crimson-500: #d9432f;
+  --color-crimson-600: #b83220;
+  --color-crimson-700: #942718;
+  --color-crimson-800: #751f13;
+  --color-crimson-900: #59180f;
+  --color-crimson-950: #330c07;
+
+  /* Semantic Steel Info Scale (#5a819b, leaves standard Tailwind sky & blue intact) */
+  --color-steel-50: #f1f5f8;
+  --color-steel-100: #dde7ee;
+  --color-steel-200: #bfd2df;
+  --color-steel-300: #97b6ca;
+  --color-steel-400: #769cb5;
+  --color-steel-500: #5a819b;
+  --color-steel-600: #47687e;
+  --color-steel-700: #385264;
+  --color-steel-800: #2c414f;
+  --color-steel-900: #21313c;
+  --color-steel-950: #131c23;
+}
+
+@layer base {
+  :root {
+    --font-display: 'Fraunces', Georgia, Cambria, 'Times New Roman', Times, serif;
+    --font-sans: 'Instrument Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+    /* Paper (Light Mode) Palette */
+    --forge-bg-canvas: #f6f0e2;
+    --forge-bg-editor: #fffbf2;
+    --forge-bg-surface: #efe7d6;
+    --forge-bg-elevated: #fffbf2;
+    --forge-bg-active: #e4d9c3;
+    --forge-border: #d9cfbb;
+    --forge-border-strong: #1b1510;
+    --forge-text: #1b1510;
+    --forge-text-secondary: #4c4134;
+    --forge-muted: #6e6250;
+    --forge-zebra: rgba(27, 21, 16, 0.03);
+    --forge-shadow-color: rgba(20, 17, 14, 0.36);
+
+    /* Semantic Accents */
+    --forge-accent: #ff5a1f;
+    --forge-accent-hover: #e04a12;
+    --forge-accent-soft: #ff7a2f;
+    --forge-success: #558230;
+    --forge-error: #c23420;
+    --forge-info: #47687e;
+
+    /* SQL Syntax Highlighting — Paper (Light) Theme */
+    --sql-syntax-keyword: #b83a0b;
+    --sql-syntax-function: #8a4b08;
+    --sql-syntax-string: #426625;
+    --sql-syntax-number: #385264;
+    --sql-syntax-type: #7a3b1e;
+    --sql-syntax-parameter: #b83220;
+    --sql-syntax-operator: #5e5344;
+    --sql-syntax-punctuation: #6e6250;
+    --sql-syntax-comment: #6e6250;
+    --sql-syntax-quoted-id: #2c231b;
+    --sql-syntax-identifier: #1b1510;
+    --sql-syntax-table: #274357;
+    --sql-syntax-active-line: rgba(27, 21, 16, 0.045);
+    --sql-syntax-selection: rgba(255, 90, 31, 0.22);
+    --sql-syntax-caret: #e04a12;
+
+    /* Backwards-compatible aliases */
+    --ide-bg-canvas: var(--forge-bg-canvas);
+    --ide-bg-editor: var(--forge-bg-editor);
+    --ide-bg-surface: var(--forge-bg-surface);
+    --ide-bg-elevated: var(--forge-bg-elevated);
+    --ide-bg-active: var(--forge-bg-active);
+    --ide-border-hairline: var(--forge-border);
+    --ide-border-subtle: #c4b89f;
+    --ide-text-primary: var(--forge-text);
+    --ide-text-secondary: var(--forge-text-secondary);
+    --ide-text-muted: var(--forge-muted);
+  }
+
+  .dark {
+    /* Ink (Dark Mode) Palette */
+    --forge-bg-canvas: #14110e;
+    --forge-bg-editor: #181410;
+    --forge-bg-surface: #1c1712;
+    --forge-bg-elevated: #251e17;
+    --forge-bg-active: #31271e;
+    --forge-border: #3a3027;
+    --forge-border-strong: #8a7e6b;
+    --forge-text: #f1eadb;
+    --forge-text-secondary: #c4b89f;
+    --forge-muted: #9e917c;
+    --forge-zebra: rgba(241, 234, 219, 0.03);
+    --forge-shadow-color: rgba(8, 6, 4, 0.72);
+
+    /* Semantic Accents */
+    --forge-accent: #ff5a1f;
+    --forge-accent-hover: #e04a12;
+    --forge-accent-soft: #ff7a2f;
+    --forge-success: #6a9f3f;
+    --forge-error: #d9432f;
+    --forge-info: #5a819b;
+
+    /* SQL Syntax Highlighting — Ink (Dark) Theme */
+    --sql-syntax-keyword: #ff7a2f;
+    --sql-syntax-function: #f0b35e;
+    --sql-syntax-string: #9bc879;
+    --sql-syntax-number: #8db7d2;
+    --sql-syntax-type: #e09f7d;
+    --sql-syntax-parameter: #ec8e80;
+    --sql-syntax-operator: #c4b89f;
+    --sql-syntax-punctuation: #9e917c;
+    --sql-syntax-comment: #9e917c;
+    --sql-syntax-quoted-id: #fffbf2;
+    --sql-syntax-identifier: #f1eadb;
+    --sql-syntax-table: #b9d2e3;
+    --sql-syntax-active-line: rgba(241, 234, 219, 0.05);
+    --sql-syntax-selection: rgba(255, 90, 31, 0.28);
+    --sql-syntax-caret: #ff5a1f;
+
+    /* Backwards-compatible aliases */
+    --ide-bg-canvas: var(--forge-bg-canvas);
+    --ide-bg-editor: var(--forge-bg-editor);
+    --ide-bg-surface: var(--forge-bg-surface);
+    --ide-bg-elevated: var(--forge-bg-elevated);
+    --ide-bg-active: var(--forge-bg-active);
+    --ide-border-hairline: var(--forge-border);
+    --ide-border-subtle: #4e4135;
+    --ide-text-primary: var(--forge-text);
+    --ide-text-secondary: var(--forge-text-secondary);
+    --ide-text-muted: var(--forge-muted);
+  }
+
+  /* Explicit SQL Editor & CodeBlock theme scopes for deterministic paper/ink switching */
+  [data-sql-theme='paper'] {
+    --forge-bg-canvas: #f6f0e2;
+    --forge-bg-editor: #fffbf2;
+    --forge-bg-surface: #efe7d6;
+    --forge-bg-elevated: #fffbf2;
+    --forge-bg-active: #e4d9c3;
+    --forge-border: #d9cfbb;
+    --forge-text: #1b1510;
+    --forge-text-secondary: #4c4134;
+    --forge-muted: #6e6250;
+    --ide-bg-canvas: var(--forge-bg-canvas);
+    --ide-bg-editor: var(--forge-bg-editor);
+    --ide-bg-surface: var(--forge-bg-surface);
+    --ide-bg-elevated: var(--forge-bg-elevated);
+    --ide-bg-active: var(--forge-bg-active);
+    --ide-border-hairline: var(--forge-border);
+    --ide-text-primary: var(--forge-text);
+    --ide-text-secondary: var(--forge-text-secondary);
+    --ide-text-muted: var(--forge-muted);
+    --sql-syntax-keyword: #b83a0b;
+    --sql-syntax-function: #8a4b08;
+    --sql-syntax-string: #426625;
+    --sql-syntax-number: #385264;
+    --sql-syntax-type: #7a3b1e;
+    --sql-syntax-parameter: #b83220;
+    --sql-syntax-operator: #5e5344;
+    --sql-syntax-punctuation: #6e6250;
+    --sql-syntax-comment: #6e6250;
+    --sql-syntax-quoted-id: #2c231b;
+    --sql-syntax-identifier: #1b1510;
+    --sql-syntax-table: #274357;
+    --sql-syntax-active-line: rgba(27, 21, 16, 0.045);
+    --sql-syntax-selection: rgba(255, 90, 31, 0.22);
+    --sql-syntax-caret: #e04a12;
+  }
+
+  [data-sql-theme='ink'] {
+    --forge-bg-canvas: #14110e;
+    --forge-bg-editor: #181410;
+    --forge-bg-surface: #1c1712;
+    --forge-bg-elevated: #251e17;
+    --forge-bg-active: #31271e;
+    --forge-border: #3a3027;
+    --forge-text: #f1eadb;
+    --forge-text-secondary: #c4b89f;
+    --forge-muted: #9e917c;
+    --ide-bg-canvas: var(--forge-bg-canvas);
+    --ide-bg-editor: var(--forge-bg-editor);
+    --ide-bg-surface: var(--forge-bg-surface);
+    --ide-bg-elevated: var(--forge-bg-elevated);
+    --ide-bg-active: var(--forge-bg-active);
+    --ide-border-hairline: var(--forge-border);
+    --ide-text-primary: var(--forge-text);
+    --ide-text-secondary: var(--forge-text-secondary);
+    --ide-text-muted: var(--forge-muted);
+    --sql-syntax-keyword: #ff7a2f;
+    --sql-syntax-function: #f0b35e;
+    --sql-syntax-string: #9bc879;
+    --sql-syntax-number: #8db7d2;
+    --sql-syntax-type: #e09f7d;
+    --sql-syntax-parameter: #ec8e80;
+    --sql-syntax-operator: #c4b89f;
+    --sql-syntax-punctuation: #9e917c;
+    --sql-syntax-comment: #9e917c;
+    --sql-syntax-quoted-id: #fffbf2;
+    --sql-syntax-identifier: #f1eadb;
+    --sql-syntax-table: #b9d2e3;
+    --sql-syntax-active-line: rgba(241, 234, 219, 0.05);
+    --sql-syntax-selection: rgba(255, 90, 31, 0.28);
+    --sql-syntax-caret: #ff5a1f;
+  }
+
+  * {
+    border-color: var(--forge-border);
+  }
+
+  html,
+  body {
+    overflow-x: hidden;
+    max-width: 100%;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    background-color: var(--forge-bg-canvas);
+    color: var(--forge-text);
+    position: relative;
+  }
+
+  /* Subtle paper-grain overlay (SVG feTurbulence, ~4% opacity, pointer-events none) */
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    pointer-events: none;
+    opacity: 0.04;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='forge-grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23forge-grain)'/%3E%3C/svg%3E");
+  }
+
+  /* Selection color orange */
+  ::selection {
+    background-color: rgba(255, 90, 31, 0.28);
+    color: var(--forge-text);
+  }
+
+  /* Visible focus ring 2px #ff5a1f offset 2px */
+  :focus-visible {
+    outline: 2px solid #ff5a1f !important;
+    outline-offset: 2px !important;
+  }
+
+  code, kbd, pre, samp, .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Mechanical button press effect (120-180ms ease-out, shift 1px down/right on :active) */
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    transition:
+      transform 140ms ease-out,
+      box-shadow 140ms ease-out,
+      background-color 140ms ease-out,
+      border-color 140ms ease-out,
+      color 140ms ease-out;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    button:not(:disabled):active,
+    [role="button"]:not(:disabled):active {
+      transform: translate(1px, 1px);
+    }
+  }
+}
+
+/* Display Font Utility (Fraunces) */
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+/* Key panels: 2px solid ink border + 4px hard offset shadow */
+.stamp {
+  border: 2px solid var(--forge-border-strong) !important;
+  box-shadow: 4px 4px 0 var(--forge-shadow-color) !important;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  button.stamp:not(:disabled):active {
+    transform: translate(1px, 1px);
+    box-shadow: 2px 2px 0 var(--forge-shadow-color) !important;
+  }
+}
+
+/* Dashed "ledger rule" dividers instead of solid hairlines between sections */
+.ledger-rule {
+  border-style: dashed !important;
+  border-color: var(--forge-border) !important;
+}
+
+/* Cold-grey to molten-orange gradient progress bar */
+.heat-bar {
+  background: linear-gradient(90deg, #8a7e6b 0%, #ff7a2f 52%, #ff5a1f 100%);
+}
+
+/* Blueprint 24px grid background for Hero */
+.forge-blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(138, 126, 107, 0.14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(138, 126, 107, 0.14) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Printed spec-sheet zebra table rows (3% ink tint) */
+.forge-zebra-table tbody tr:nth-child(even) {
+  background-color: var(--forge-zebra);
+}
+
+/* Rotated SOLVED Stamp animation with slight overshoot */
+@keyframes forge-stamp-slam {
+  0% {
+    opacity: 0;
+    transform: rotate(-8deg) scale(1.45);
+  }
+  70% {
+    opacity: 1;
+    transform: rotate(-8deg) scale(0.94);
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(-8deg) scale(1);
+  }
+}
+
+.animate-forge-stamp {
+  transform: rotate(-8deg);
+  animation: forge-stamp-slam 180ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-forge-stamp {
+    animation: none;
+    transform: rotate(-8deg);
+  }
+}
+
+/* Structural Surface Utilities */
+.bg-ide-canvas {
+  background-color: var(--forge-bg-canvas);
+}
+
+.bg-ide-editor {
+  background-color: var(--forge-bg-editor);
+}
+
+.bg-ide-surface {
+  background-color: var(--forge-bg-surface);
+}
+
+.bg-ide-elevated {
+  background-color: var(--forge-bg-elevated);
+}
+
+.bg-ide-active {
+  background-color: var(--forge-bg-active);
+}
+
+.border-ide-hairline {
+  border-color: var(--forge-border);
+}
+
+.border-ide-subtle {
+  border-color: var(--ide-border-subtle);
+}
+
+.text-ide-primary {
+  color: var(--forge-text);
+}
+
+.text-ide-secondary {
+  color: var(--forge-text-secondary);
+}
+
+.text-ide-muted {
+  color: var(--forge-muted);
+}
+
+/* SQL Syntax Highlighting Token Classes (Paper & Ink synchronized) */
+.sql-tok-keyword {
+  color: var(--sql-syntax-keyword);
+  font-weight: 600;
+}
+
+.sql-tok-function {
+  color: var(--sql-syntax-function);
+  font-weight: 500;
+}
+
+.sql-tok-string {
+  color: var(--sql-syntax-string);
+}
+
+.sql-tok-number {
+  color: var(--sql-syntax-number);
+}
+
+.sql-tok-type {
+  color: var(--sql-syntax-type);
+  font-weight: 500;
+}
+
+.sql-tok-parameter {
+  color: var(--sql-syntax-parameter);
+  font-weight: 500;
+}
+
+.sql-tok-operator {
+  color: var(--sql-syntax-operator);
+}
+
+.sql-tok-punctuation {
+  color: var(--sql-syntax-punctuation);
+}
+
+.sql-tok-comment {
+  color: var(--sql-syntax-comment);
+  font-style: italic;
+}
+
+.sql-tok-quoted-id {
+  color: var(--sql-syntax-quoted-id);
+  font-weight: 500;
+}
+
+.sql-tok-table {
+  color: var(--sql-syntax-table);
+  font-weight: 500;
+}
+
+.sql-tok-identifier {
+  color: var(--sql-syntax-identifier);
+}
+
+.sql-editor-active-line {
+  background-color: var(--sql-syntax-active-line);
+}
+
+.sql-editor-textarea {
+  caret-color: var(--sql-syntax-caret);
+}
+
+.sql-editor-textarea::selection {
+  background-color: var(--sql-syntax-selection);
+  color: transparent;
+}
+
+/* Sidebar Question Row with browser-native off-screen layout & paint skipping */
+.sidebar-question-row {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 72px;
+}
+
+/* Result Table Row off-screen layout & paint skipping for 100..1,000 visible rows */
+.results-row-cv {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 32px;
+}
+
+/* Primary Molten Orange Action Button */
+.btn-forge-primary {
+  background-color: #ff5a1f;
+  color: #14110e;
+  border: 1.5px solid #14110e;
+  box-shadow: 2px 2px 0 var(--forge-shadow-color);
+  font-weight: 700;
+}
+
+.btn-forge-primary:hover:not(:disabled) {
+  background-color: #e04a12;
+}
+
+.btn-forge-primary:active:not(:disabled) {
+  box-shadow: 1px 1px 0 var(--forge-shadow-color);
+}
+
+/* Ink Filled Secondary Action Button */
+.btn-forge-ink {
+  background-color: var(--forge-text);
+  color: var(--forge-bg-canvas);
+  border: 1.5px solid var(--forge-text);
+  box-shadow: 2px 2px 0 var(--forge-shadow-color);
+  font-weight: 600;
+}
+
+.btn-forge-ink:hover:not(:disabled) {
+  opacity: 0.92;
+}
+
+.btn-forge-ink:active:not(:disabled) {
+  box-shadow: 1px 1px 0 var(--forge-shadow-color);
+}
+
+/* Semantic 6px Status Dots (keep rounded-full only for dots) */
+.ide-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 9999px;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.ide-dot-green {
+  background-color: #6a9f3f;
+}
+
+.ide-dot-amber {
+  background-color: #ff5a1f;
+}
+
+.ide-dot-rose {
+  background-color: #d9432f;
+}
+
+.ide-dot-blue {
+  background-color: #5a819b;
+}
+
+.ide-dot-cyan {
+  background-color: #8a7e6b;
+}
+
+/* Slim Scrollbars — molten orange on hover */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(138, 126, 107, 0.35);
+  border-radius: 0px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff5a1f;
+}
+
+/* Active Tab Bottom Accent with mechanical slide */
+.ide-tab-active-accent {
+  position: relative;
+}
+
+.ide-tab-active-accent::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: #ff5a1f;
+}
+
+/* Desktop-only split pane sizing so <1024px always renders 100% width/height */
+@media (min-width: 1024px) {
+  .lg-split-w {
+    width: var(--split-w, 50%) !important;
+  }
+  .lg-split-h {
+    height: var(--split-h, 50%) !important;
+  }
+}
+
+/* Print / Save as PDF clean single-column stylesheet */
+@media print {
+  @page {
+    margin: 14mm 12mm;
+  }
+
+  html,
+  body,
+  #root,
+  .cheatsheet-app-shell,
+  .cheatsheet-print-root {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+    color: #14110e !important;
+  }
+
+  body::after {
+    display: none !important;
+  }
+
+  .cheatsheet-app-shell > div,
+  .cheatsheet-print-root > div {
+    height: auto !important;
+    overflow: visible !important;
+    display: block !important;
+  }
+
+  .cheatsheet-section-print {
+    break-before: page;
+    page-break-before: always;
+    box-shadow: none !important;
+    border: 1.5px solid #14110e !important;
+    background: #ffffff !important;
+    color: #14110e !important;
+  }
+
+  .cheatsheet-section-print:first-of-type {
+    break-before: auto;
+    page-break-before: auto;
+  }
+
+  .print-break-inside-avoid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .stamp {
+    box-shadow: none !important;
+    border-color: #14110e !important;
+  }
+}
+
+
